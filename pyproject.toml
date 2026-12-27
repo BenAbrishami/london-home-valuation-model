@@ -1,0 +1,22 @@
+[project]
+name = "london-home-valuation-model"
+version = "1.0.0"
+description = "How accurately can open sold-price data estimate a North London home's price?"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "scikit-learn>=1.5", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+lhvm = "lhvm.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
