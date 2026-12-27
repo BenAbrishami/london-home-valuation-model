@@ -1,0 +1,5 @@
+confidence,sales,typical_error_pct,within_10_pct,within_20_pct
+1 of 4 (surest),393,11.8,43.3,74.0
+2 of 4,393,12.9,40.5,66.9
+3 of 4,392,17.9,30.1,55.6
+4 of 4 (least sure),393,22.2,24.4,44.8
